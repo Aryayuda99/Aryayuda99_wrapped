@@ -9,6 +9,15 @@ const YEAR = new Date().getFullYear();
 const DISPLAY_NAME = "Yuda's";
 const SUBTITLE = 'Information Systems Student · Web Dev & UI/UX.';
 
+function escapeXml(str) {
+  return String(str)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;')
+    .replaceAll("'", '&apos;');
+}
+
 if (!TOKEN) {
   console.error('Error: GH_TOKEN environment variable is required.');
   process.exit(1);
@@ -157,11 +166,11 @@ function buildHeroSVG() {
   <path d="M 738 148 Q 738 172 762 172 Q 738 172 738 196 Q 738 172 714 172 Q 738 172 738 148 Z" fill="#d8b4fe" />
 
   <!-- Teks Hero -->
-  <text x="40" y="68" fill="#d9f93b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB WRAPPED • @${USERNAME.toUpperCase()}</text>
-  <text x="38" y="132" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">${DISPLAY_NAME}</text>
+  <text x="40" y="68" fill="#d9f93b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB WRAPPED • @${escapeXml(USERNAME.toUpperCase())}</text>
+  <text x="38" y="132" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">${escapeXml(DISPLAY_NAME)}</text>
   <text x="38" y="192" fill="#d9f93b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">${YEAR}</text>
   <text x="38" y="250" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Wrapped</text>
-  <text x="40" y="286" fill="#c9d1d9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">${SUBTITLE}</text>
+  <text x="40" y="286" fill="#c9d1d9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">${escapeXml(SUBTITLE)}</text>
 </svg>`;
 }
 
@@ -219,7 +228,7 @@ function buildStatsSVG(s) {
 function buildLanguagesSVG(s) {
   const palette = ['#d9f93b', '#ff5fa2', '#d8b4fe', '#ff5a26', '#2146ff', '#22d3ee'];
   const totalSize = s.languages.reduce((acc, l) => acc + l.size, 0) || 1;
-  const topLang = s.languages[0]?.name || 'No Data';
+  const topLang = escapeXml(s.languages[0]?.name || 'No Data');
 
   let cursorX = 0;
   const barWidth = 850;
@@ -235,14 +244,17 @@ function buildLanguagesSVG(s) {
   const legend = s.languages
     .map((lang, i) => {
       const pct = ((lang.size / totalSize) * 100).toFixed(1);
-      const x = i * 142;
+      const col = i % 3;
+      const row = Math.floor(i / 3);
+      const x = col * 285;
+      const y = 100 + row * 24;
       return `
-      <circle cx="${x + 6}" cy="98" r="5" fill="${palette[i % palette.length]}" />
-      <text x="${x + 17}" y="102" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="11" font-weight="600">${lang.name} ${pct}%</text>`;
+      <circle cx="${x + 6}" cy="${y}" r="5" fill="${palette[i % palette.length]}" />
+      <text x="${x + 18}" y="${y + 4}" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">${escapeXml(lang.name)} ${pct}%</text>`;
     })
     .join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="850" height="114" viewBox="0 0 850 114">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140">
   <text x="2" y="34" fill="#8b949e" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">TOP LANGUAGES</text>
   <text x="848" y="36" text-anchor="end" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8">${topLang}</text>
   ${segments}
