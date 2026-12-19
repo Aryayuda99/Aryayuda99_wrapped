@@ -1,1 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="310" viewBox="0 0 850 310">
+  <rect width="850" height="310" rx="18" fill="#111111" />
+  <line x1="36" y1="24" x2="814" y2="24" stroke="#2c2c2c" stroke-width="1.5" />
 
+  <!-- Dekorasi Geometris Kanan -->
+  <circle cx="685" cy="120" r="88" fill="#d9f93b" />
+  <rect x="572" y="168" width="86" height="86" rx="16" fill="#2146ff" transform="rotate(-10 615 211)" />
+  <path d="M 658 286 A 105 105 0 0 1 763 181 L 763 286 Z" fill="#ff5fa2" />
+  <path d="M 738 148 Q 738 172 762 172 Q 738 172 738 196 Q 738 172 714 172 Q 738 172 738 148 Z" fill="#d8b4fe" />
+
+  <!-- Teks Hero -->
+  <text x="40" y="68" fill="#d9f93b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB WRAPPED • @ARYAYUDA99</text>
+  <text x="38" y="132" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Yuda's</text>
+  <text x="38" y="192" fill="#d9f93b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">2026</text>
+  <text x="38" y="250" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Wrapped</text>
+  <text x="40" y="286" fill="#c9d1d9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">Information Systems Student · Web Dev & UI/UX.</text>
+</svg>

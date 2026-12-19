@@ -1,1 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430">
+  <!-- Contributions Card (Lime) -->
+  <rect x="0" y="0" width="540" height="212" rx="22" fill="#d9f93b" />
+  <text x="30" y="38" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS</text>
+  <text x="28" y="114" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-3">218</text>
+  
+      <rect x="32" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="44" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">J</text>
+      <rect x="72" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="84" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">F</text>
+      <rect x="112" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="124" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">M</text>
+      <rect x="152" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="164" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A</text>
+      <rect x="192" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="204" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">M</text>
+      <rect x="232" y="134" width="24" height="38" rx="4" fill="#96ae26" />
+      <text x="244" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">J</text>
+      <rect x="272" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="284" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">J</text>
+      <rect x="312" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="324" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">A</text>
+      <rect x="352" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="364" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">S</text>
+      <rect x="392" y="168" width="24" height="4" rx="4" fill="#96ae26" />
+      <text x="404" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">O</text>
+      <rect x="432" y="163" width="24" height="9" rx="4" fill="#96ae26" />
+      <text x="444" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">N</text>
+      <rect x="472" y="114" width="24" height="58" rx="4" fill="#111111" />
+      <text x="484" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">D</text>
 
+  <!-- Longest Streak Card (Pink) -->
+  <rect x="556" y="0" width="294" height="212" rx="22" fill="#ff5fa2" />
+  <text x="584" y="38" fill="#631b3a" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">LONGEST STREAK</text>
+  <text x="582" y="116" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-2">5</text>
+  <text x="584" y="148" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">days in a row</text>
+  <text x="584" y="188" fill="#631b3a" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CURRENT STREAK: 3 DAYS</text>
+
+  <!-- Best Month Card (Lavender) -->
+  <rect x="0" y="228" width="272" height="202" rx="22" fill="#d8b4fe" />
+  <text x="28" y="266" fill="#4c2c73" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">BEST MONTH</text>
+  <text x="26" y="352" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">Dec</text>
+  <text x="28" y="398" fill="#4c2c73" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">113 CONTRIBUTIONS</text>
+
+  <!-- Best Day Card (Orange) -->
+  <rect x="288" y="228" width="272" height="202" rx="22" fill="#ff5a26" />
+  <text x="316" y="266" fill="#5e1d08" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">BEST DAY</text>
+  <text x="314" y="352" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">Sat</text>
+  <text x="316" y="398" fill="#5e1d08" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">60 ON SATURDAYS</text>
+
+  <!-- Stars Card (Blue) -->
+  <rect x="576" y="228" width="274" height="202" rx="22" fill="#2146ff" />
+  <text x="604" y="266" fill="#b8c6ff" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">STARS</text>
+  <path d="M 806 250 Q 806 270 826 270 Q 806 270 806 290 Q 806 270 786 270 Q 806 270 806 250 Z" fill="#d9f93b" />
+  <text x="602" y="352" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" letter-spacing="-2">0</text>
+  <text x="604" y="398" fill="#b8c6ff" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">ACROSS 11 PUBLIC REPOS</text>
+</svg>
