@@ -10,8 +10,8 @@
 
   <!-- Teks Hero -->
   <text x="40" y="68" fill="#d9f93b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.5">GITHUB WRAPPED • @ARYAYUDA99</text>
-  <text x="38" y="132" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Yuda's</text>
+  <text x="38" y="132" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Yuda&apos;s</text>
   <text x="38" y="192" fill="#d9f93b" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">2026</text>
   <text x="38" y="250" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="900" letter-spacing="-2">Wrapped</text>
-  <text x="40" y="286" fill="#c9d1d9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">Information Systems Student · Web Dev & UI/UX.</text>
+  <text x="40" y="286" fill="#c9d1d9" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="600">Information Systems Student · Web Dev &amp; UI/UX.</text>
 </svg>
