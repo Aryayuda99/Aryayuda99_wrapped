@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="140" viewBox="0 0 850 140">
   <text x="2" y="34" fill="#8b949e" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">TOP LANGUAGES</text>
   <text x="848" y="36" text-anchor="end" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="900" letter-spacing="-0.8">Blade</text>
-  <rect x="0" y="54" width="207.17163455354853" height="22" rx="6" fill="#d9f93b" /><rect x="211.17163455354853" y="54" width="192.38927816651355" height="22" rx="6" fill="#ff5fa2" /><rect x="407.5609127200621" y="54" width="146.68418040076733" height="22" rx="6" fill="#d8b4fe" /><rect x="558.2450931208294" y="54" width="109.04849793020799" height="22" rx="6" fill="#ff5a26" /><rect x="671.2935910510374" y="54" width="102.12830333135629" height="22" rx="6" fill="#2146ff" /><rect x="777.4218943823937" y="54" width="68.57810561760631" height="22" rx="6" fill="#22d3ee" />
+  <rect x="0" y="54" width="205.3533709905599" height="22" rx="6" fill="#d9f93b" /><rect x="209.3533709905599" y="54" width="190.69829599740385" height="22" rx="6" fill="#ff5fa2" /><rect x="404.05166698796376" y="54" width="152.7055405919078" height="22" rx="6" fill="#d8b4fe" /><rect x="560.7572075798715" y="54" width="108.07510978993214" height="22" rx="6" fill="#ff5a26" /><rect x="672.8323173698037" y="54" width="101.21450055023384" height="22" rx="6" fill="#2146ff" /><rect x="778.0468179200376" y="54" width="67.95318207996249" height="22" rx="6" fill="#22d3ee" />
   
       <circle cx="6" cy="100" r="5" fill="#d9f93b" />
-      <text x="18" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Blade 24.8%</text>
+      <text x="18" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Blade 24.6%</text>
       <circle cx="291" cy="100" r="5" fill="#ff5fa2" />
-      <text x="303" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">PHP 23.1%</text>
+      <text x="303" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">PHP 22.9%</text>
       <circle cx="576" cy="100" r="5" fill="#d8b4fe" />
-      <text x="588" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript 17.7%</text>
+      <text x="588" y="104" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">TypeScript 18.4%</text>
       <circle cx="6" cy="124" r="5" fill="#ff5a26" />
-      <text x="18" y="128" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">JavaScript 13.3%</text>
+      <text x="18" y="128" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">JavaScript 13.2%</text>
       <circle cx="291" cy="124" r="5" fill="#2146ff" />
-      <text x="303" y="128" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Jupyter Notebook 12.5%</text>
+      <text x="303" y="128" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">Jupyter Notebook 12.4%</text>
       <circle cx="576" cy="124" r="5" fill="#22d3ee" />
       <text x="588" y="128" fill="#c9d1d9" font-family="ui-monospace, monospace" font-size="12" font-weight="600">CSS 8.5%</text>
 </svg>

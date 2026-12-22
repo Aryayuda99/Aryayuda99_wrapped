@@ -2,7 +2,7 @@
   <!-- Contributions Card (Lime) -->
   <rect x="0" y="0" width="540" height="212" rx="22" fill="#d9f93b" />
   <text x="30" y="38" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">CONTRIBUTIONS</text>
-  <text x="28" y="114" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-3">225</text>
+  <text x="28" y="114" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-3">227</text>
   
       <rect x="32" y="168" width="24" height="4" rx="4" fill="#96ae26" />
       <text x="44" y="192" text-anchor="middle" fill="#4f5c14" font-family="ui-monospace, monospace" font-size="11" font-weight="700">J</text>
@@ -34,13 +34,13 @@
   <text x="584" y="38" fill="#631b3a" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">LONGEST STREAK</text>
   <text x="582" y="116" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-2">5</text>
   <text x="584" y="148" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">days in a row</text>
-  <text x="584" y="188" fill="#631b3a" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CURRENT STREAK: 4 DAYS</text>
+  <text x="584" y="188" fill="#631b3a" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CURRENT STREAK: 5 DAYS</text>
 
   <!-- Best Month Card (Lavender) -->
   <rect x="0" y="228" width="272" height="202" rx="22" fill="#d8b4fe" />
   <text x="28" y="266" fill="#4c2c73" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">BEST MONTH</text>
   <text x="26" y="352" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="900" letter-spacing="-2">Dec</text>
-  <text x="28" y="398" fill="#4c2c73" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">120 CONTRIBUTIONS</text>
+  <text x="28" y="398" fill="#4c2c73" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">122 CONTRIBUTIONS</text>
 
   <!-- Best Day Card (Orange) -->
   <rect x="288" y="228" width="272" height="202" rx="22" fill="#ff5a26" />
