@@ -34,7 +34,7 @@
   <text x="584" y="38" fill="#631b3a" font-family="ui-monospace, monospace" font-size="13" font-weight="700" letter-spacing="1.2">LONGEST STREAK</text>
   <text x="582" y="116" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="76" font-weight="900" letter-spacing="-2">5</text>
   <text x="584" y="148" fill="#111111" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="800">days in a row</text>
-  <text x="584" y="188" fill="#631b3a" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CURRENT STREAK: 5 DAYS</text>
+  <text x="584" y="188" fill="#631b3a" font-family="ui-monospace, monospace" font-size="12" font-weight="700" letter-spacing="1">CURRENT STREAK: 0 DAYS</text>
 
   <!-- Best Month Card (Lavender) -->
   <rect x="0" y="228" width="272" height="202" rx="22" fill="#d8b4fe" />
